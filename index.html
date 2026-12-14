@@ -6,105 +6,130 @@
 <title>Untuk Kamu</title>
 
 <style>
-body{
-margin:0;
-font-family:Arial, Helvetica, sans-serif;
-background:linear-gradient(135deg,#ff9a9e,#fad0c4);
-min-height:100vh;
-display:flex;
-align-items:center;
-justify-content:center;
-text-align:center;
-color:white;
-overflow:hidden;
-padding:20px;
+* {
+box-sizing: border-box;
 }
 
-.card{
-background:rgba(0,0,0,0.25);
-padding:20px;
-border-radius:20px;
-max-width:500px;
-z-index:2;
-position:relative;
-backdrop-filter:blur(8px);
+body {
+margin: 0;
+font-family: Arial, Helvetica, sans-serif;
+background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+min-height: 100vh;
+display: flex;
+align-items: center;
+justify-content: center;
+text-align: center;
+color: white;
+padding: 20px;
+overflow-x: hidden;
 }
 
-.photos{
-display:flex;
-justify-content:center;
-gap:8px;
-margin-bottom:12px;
-flex-wrap:wrap;
+.card {
+background: rgba(0,0,0,0.25);
+padding: 25px 20px;
+border-radius: 20px;
+width: 100%;
+max-width: 500px;
+z-index: 2;
+position: relative;
+backdrop-filter: blur(8px);
+margin: 20px 0;
 }
 
-.photo{
-width:75px;
-height:75px;
-object-fit:cover;
-border-radius:15px;
-border:2px solid white;
+.photos {
+display: flex;
+justify-content: center;
+gap: 10px;
+margin-bottom: 20px;
+flex-wrap: wrap;
 }
 
-h1{
-font-size:15px;
-margin-bottom:10px;
+.photo {
+width: 100px;
+height: 100px;
+object-fit: cover;
+border-radius: 15px;
+border: 2px solid white;
 }
 
-p{
-font-size:9px;
-margin:4px 0;
-line-height:1.3;
+h1 {
+font-size: 19px;
+margin-bottom: 20px;
+line-height: 1.5;
 }
 
-.buttons{
-margin-top:18px;
-position:relative;
-height:80px;
+.letter {
+text-align: left;
+font-size: 13px;
+line-height: 1.8;
 }
 
-button{
-padding:6px 12px;
-font-size:10px;
-border:none;
-border-radius:8px;
-cursor:pointer;
+.letter p {
+margin: 0 0 15px;
 }
 
-#yes{
-background:#4CAF50;
-color:white;
+.letter strong {
+font-size: 13px;
 }
 
-#no{
-background:#ff4d6d;
-color:white;
-position:absolute;
+.question {
+font-size: 16px;
+font-weight: bold;
+margin-top: 25px;
 }
 
-.hidden{
-display:none;
+.buttons {
+margin-top: 25px;
+position: relative;
+height: 90px;
 }
 
-#result{
-margin-top:12px;
-font-size:11px;
+button {
+padding: 10px 20px;
+font-size: 13px;
+border: none;
+border-radius: 10px;
+cursor: pointer;
 }
 
-@keyframes fall{
-to{
-transform:translateY(100vh);
-opacity:0;
+#yes {
+background: #4CAF50;
+color: white;
+}
+
+#no {
+background: #ff4d6d;
+color: white;
+position: absolute;
+left: 55%;
+}
+
+.hidden {
+display: none;
+}
+
+#result {
+margin-top: 20px;
+font-size: 15px;
+font-weight: bold;
+}
+
+@keyframes fall {
+to {
+transform: translateY(110vh);
+opacity: 0;
 }
 }
 
-.heart{
-position:fixed;
-top:-20px;
-font-size:15px;
-animation:fall 4s linear;
-pointer-events:none;
+.heart {
+position: fixed;
+top: -20px;
+font-size: 18px;
+animation: fall 5s linear;
+pointer-events: none;
+z-index: 1;
 }
+
 </style>
 </head>
 
@@ -117,36 +142,45 @@ pointer-events:none;
 <img src="IMG_20261114_163803.jpg" class="photo">
 </div>
 
-<h1>Hai WULAAAANNN🌹</h1>
+<h1>Untukmu, yang kutemukan di penghujung tahun. ❤️</h1>
 
-<p>Sudah beberapa kali aku memperhatikanmu saat tidur, dan rasanya manis sekali.</p>
+<div class="letter">
 
-<p>Ada sedikit cerita. Sejak kita bertemu, aku selalu menikmati setiap obrolan kita.</p>
+<p>Jika seseorang bertanya kepadaku, apa hal terbaik yang terjadi tahun ini, mungkin jawabanku sederhana: aku menemukanmu.</p>
 
-<p>Entah kenapa, setiap pesan darimu selalu membuat hariku lebih cerah.</p>
+<p>Lucu rasanya, setelah melewati begitu banyak hari, cerita, kehilangan, dan hal-hal yang tidak selalu berjalan sebagaimana mestinya, ternyata salah satu bagian paling indah dari tahun ini justru datang ketika tahun hampir selesai. Di antara sekian banyak hal yang terjadi, semesta seolah menyimpan satu kejutan kecil untuk kutemukan di penghujung perjalanan ini. Dan kejutan itu adalah kamu.</p>
 
-<p>Aku selalu menyukai suaramu, memandang kedua matamu, mencium aroma tubuhmu dan aku senang mendengarkan cerita-ceritamu.</p>
+<p>Aku senang telah menemukanmu. Senang bisa mengenalmu, mendengar ceritamu, mengetahui hal-hal kecil tentangmu, dan perlahan memiliki seseorang yang kehadirannya membuat hari-hariku terasa sedikit lebih hangat. Aku tidak tahu bagaimana perjalanan kita nantinya, tetapi untuk saat ini, aku benar-benar bersyukur bahwa jalan kita akhirnya bersinggungan.</p>
 
-<p>Bagiku, kamu adalah wanita yang sangat menarik, dan kamu harus tahu bahwa kamu itu sosok yang luar biasa kuat.</p>
+<p>Aku tahu, kita bukan dua orang yang datang tanpa luka. Kita sama-sama pernah mengenal gelap, pernah melewati malam-malam yang panjang, pernah merasakan kehilangan, kecewa, dan mungkin pernah berpikir bahwa beberapa hal indah tidak lagi ditakdirkan untuk kita. Ada bagian dari diri kita yang mungkin masih belajar untuk pulih, masih belajar percaya, dan masih belajar bahwa kebahagiaan tidak harus selalu berakhir dengan kesedihan.</p>
 
-<p>Aku ingin menjadi seseorang yang bisa memberimu lebih banyak kekuatan lagi.</p>
+<p>Namun, aku berharap kali ini kita bisa menjadi sesuatu yang berbeda.</p>
 
-<p>Mungkin saat ini aku belum bisa memberikan seluruh dunia untukmu, tapi aku akan terus berusaha sampai suatu hari nanti aku bisa membuatmu benar-benar bahagia.</p>
+<p>Aku tidak ingin menjadi seseorang yang sekadar datang untuk mengisi kekosonganmu, begitu pula aku tidak mengharapkanmu menjadi penyembuh atas segala lukaku. Aku hanya ingin kita saling menemani, saling memahami, dan saling menjaga tanpa harus kehilangan diri sendiri.</p>
 
-<p>Aku ingin selalu ada untukmu dan memberikan apa pun yang kamu butuhkan agar kamu bisa menjadi versi terbaik dari dirimu sendiri.</p>
+<p>Semoga dua orang yang pernah melewati gelap ini bisa menjadi cahaya baru bagi satu sama lain. Bukan cahaya yang membakar, melainkan cahaya yang menghangatkan. Bukan cahaya yang menyilaukan sesaat, melainkan yang tetap menyala bahkan ketika hari-hari tidak selalu mudah.</p>
 
-<p>Aku juga ingin selalu membuatmu merasa aman saat berada di sisiku.</p>
+<p>Dan jika tahun ini harus meninggalkan sesuatu yang paling ingin kuingat, aku ingin mengingat bahwa di antara segala hal yang pernah terjadi, aku pernah menemukanmu.</p>
 
-<p>Aku berdoa agar kamu selalu menang dalam hidupmu, aku ingin melihatmu selalu menang dalam hal apapun di hidupmu.</p>
+<p>Terima kasih sudah hadir di penghujung tahun ini. Semoga setelah semua gelap yang pernah kita lalui, masih ada begitu banyak pagi yang terang untuk kita sambut bersama.</p>
 
-<p>Jadi… tetaplah di sisiku, ya? ❤️</p>
+<p><strong>Ternyata, salah satu hal terbaik yang diberikan tahun ini kepadaku adalah kamu.</strong></p>
 
-<div class="buttons">
-<button id="yes" onclick="yesClicked()">Mau</button>
-<button id="no" onmouseover="moveButton()">Tidak</button>
 </div>
 
-<p id="result" class="hidden">Yay! Aku bahagia sekali 😭❤️</p>
+<p class="question">Maukah kamu terus berada di sisiku? ❤️</p>
+
+<div class="buttons">
+
+<button id="yes" onclick="yesClicked()">Mau ❤️</button>
+
+<button id="no" onmouseover="moveButton()" ontouchstart="moveButton()">Tidak</button>
+
+</div>
+
+<p id="result" class="hidden">
+Yay! Aku bahagia sekali 😭❤️
+</p>
 
 </div>
 
@@ -155,36 +189,55 @@ pointer-events:none;
 </audio>
 
 <script>
+
 const music = document.getElementById("bgMusic");
 
-document.body.addEventListener("click", function () {
-music.play();
+document.body.addEventListener("click", function() {
+music.play().catch(() => {});
 }, { once: true });
 
-function moveButton(){
-const btn=document.getElementById("no");
-const x=Math.random()*300;
-const y=Math.random()*80;
-btn.style.left=x+"px";
-btn.style.top=y+"px";
+function moveButton() {
+
+const btn = document.getElementById("no");
+
+const maxX = Math.max(0, window.innerWidth - btn.offsetWidth - 30);
+const maxY = 70;
+
+const x = Math.random() * maxX;
+const y = Math.random() * maxY;
+
+btn.style.left = x + "px";
+btn.style.top = y + "px";
+
 }
 
-function yesClicked(){
+function yesClicked() {
+
 document.getElementById("result").classList.remove("hidden");
+
+document.getElementById("yes").innerText = "Aku juga sayang kamu! ❤️";
+
+document.getElementById("no").style.display = "none";
+
 }
 
-setInterval(function(){
-const heart=document.createElement("div");
-heart.className="heart";
-heart.innerHTML="❤️";
-heart.style.left=Math.random()*100+"vw";
+setInterval(function() {
+
+const heart = document.createElement("div");
+
+heart.className = "heart";
+heart.innerHTML = "❤️";
+
+heart.style.left = Math.random() * 100 + "vw";
+
 document.body.appendChild(heart);
 
-setTimeout(function(){
+setTimeout(function() {
 heart.remove();
-},4000);
+}, 5000);
 
-},500);
+}, 500);
+
 </script>
 
 </body>
